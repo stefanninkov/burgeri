@@ -1,0 +1,223 @@
+<!doctype html>
+<html lang="sr-Latn">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Burgeri Bato! · Debeli burgeri. Sve domaće.</title>
+    <meta
+      name="description"
+      content="Domaći burgeri iz prikolice. Meso meljemo sami, zemičke pečemo sami, povrće iz naše bašte. Uz svaki burger ide pomfrit 200 g i sok po želji."
+    />
+    <meta property="og:title" content="Burgeri Bato! · Debeli burgeri. Sve domaće." />
+    <meta
+      property="og:description"
+      content="Domaći burgeri iz prikolice. Meso meljemo sami, zemičke pečemo sami, povrće iz naše bašte. Uz svaki burger ide pomfrit 200 g i sok po želji."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="sr_RS" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Caveat:wght@600;700&family=Karla:ital,wght@0,400;0,700;1,400&display=swap"
+    />
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <!-- ===================== HERO ===================== -->
+    <header class="hero">
+      <div id="pecat" class="hero-pecat"></div>
+      <!-- OVDE bi mogla velika fotografija burgera kao pozadina hero sekcije
+           (dodaj je kao <img loading="eager"> ili background-image kad bude spremna) -->
+      <h1 class="hero-naslov">
+        Debeli burgeri.<br />
+        <span class="crveno">Sve domaće.</span>
+      </h1>
+      <p class="hero-podnaslov rukom">
+        meso meljemo sami · zemičke pečemo sami · povrće iz naše bašte
+      </p>
+      <ul class="hero-tvrdnje" role="list">
+        <li>200 g mesa, sočno i masno kako treba</li>
+        <li>pomfrit od svežeg krompira</li>
+        <li>pečeno tek kad naručiš</li>
+      </ul>
+      <button type="button" id="dugme-meni" class="dugme">Pogledaj meni</button>
+    </header>
+
+    <!-- ===================== CRVENA TRAKA ===================== -->
+    <div class="traka-omot">
+      <p class="traka">UZ SVAKI BURGER IDE POMFRIT 200 G I SOK PO ŽELJI</p>
+    </div>
+
+    <!-- ===================== MENI ===================== -->
+    <main>
+      <section id="meni" class="sekcija sekcija-meni" aria-labelledby="meni-naslov">
+        <h2 id="meni-naslov" class="sekcija-naslov">Meni</h2>
+
+        <div class="meni-mreza">
+          <article class="kartica">
+            <!-- OVDE: fotografija normalnog burgera, npr.
+                 <img class="kartica-slika" src="..." alt="Normalan burger" loading="lazy" width="600" height="400"> -->
+            <h3 class="kartica-naslov">Normalan burger</h3>
+            <p class="kartica-gramaza">200 g mesa</p>
+            <p class="kartica-opis">
+              Domaća zemička, sočna pljeskavica od junećeg vrata koji sami
+              meljemo, čedar, hrskava slaninica, luk, paradajz, iceberg, kiseli
+              krastavci i naš burger sos.
+            </p>
+            <p class="kartica-cena">
+              <span class="cena">
+                <svg class="cena-krug" viewBox="0 0 130 64" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M14 34 C11 15 40 6 66 7 C95 8 119 17 117 33 C115 50 87 58 58 57 C33 56 14 50 15 36 C15 28 23 21 33 18" />
+                </svg>
+                850 din
+              </span>
+            </p>
+          </article>
+
+          <article class="kartica kartica-ljuta">
+            <p class="oznaka-ljuto" aria-label="Ljuto">LJUTO!</p>
+            <!-- OVDE: fotografija ljutog burgera (img sa loading="lazy") -->
+            <h3 class="kartica-naslov">Ljuti burger</h3>
+            <p class="kartica-gramaza">200 g mesa</p>
+            <p class="kartica-opis">
+              Sve što ima normalan, plus halapenjo i naša domaća ljuta paprika
+              belolučanka. Ljuto koje se pamti, ne ljuto koje boli.
+            </p>
+            <p class="kartica-cena">
+              <span class="cena">
+                <svg class="cena-krug" viewBox="0 0 130 64" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M14 34 C11 15 40 6 66 7 C95 8 119 17 117 33 C115 50 87 58 58 57 C33 56 14 50 15 36 C15 28 23 21 33 18" />
+                </svg>
+                900 din
+              </span>
+            </p>
+          </article>
+
+          <article class="kartica">
+            <!-- OVDE: fotografija velikog burgera (img sa loading="lazy") -->
+            <h3 class="kartica-naslov">Veliki burger</h3>
+            <p class="kartica-gramaza">400 g mesa</p>
+            <p class="kartica-opis">
+              Za ozbiljno gladne. Dupla porcija mesa, duplo čedra, duplo
+              slaninice. Svi prilozi kao kod normalnog, samo ga drži obema
+              rukama.
+            </p>
+            <p class="kartica-cena">
+              <span class="cena">
+                <svg class="cena-krug" viewBox="0 0 130 64" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M14 34 C11 15 40 6 66 7 C95 8 119 17 117 33 C115 50 87 58 58 57 C33 56 14 50 15 36 C15 28 23 21 33 18" />
+                </svg>
+                1.100 din
+              </span>
+            </p>
+          </article>
+
+          <article class="kartica">
+            <!-- OVDE: fotografija mini burgera (img sa loading="lazy") -->
+            <h3 class="kartica-naslov">Mini burgeri</h3>
+            <p class="kartica-gramaza">set od 6 komada, 40–50 g mesa</p>
+            <p class="kartica-opis">
+              Šest malih burgera u domaćim mini zemičkama. Za deljenje, za
+              klince, ili za one koji ne mogu da se odluče.
+            </p>
+            <p class="kartica-cena">
+              <span class="cena">
+                <svg class="cena-krug" viewBox="0 0 130 64" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M14 34 C11 15 40 6 66 7 C95 8 119 17 117 33 C115 50 87 58 58 57 C33 56 14 50 15 36 C15 28 23 21 33 18" />
+                </svg>
+                1.050 din
+              </span>
+            </p>
+          </article>
+        </div>
+
+        <p class="meni-napomena rukom">
+          Ne voliš nešto od priloga? Kaži, izbacimo. Hoćeš pesto sos ili senf?
+          Kaži, dodamo.
+        </p>
+      </section>
+
+      <!-- ===================== ŠTA IDE U SVAKI BURGER ===================== -->
+      <section class="sekcija sekcija-sastojci" aria-labelledby="sastojci-naslov">
+        <h2 id="sastojci-naslov" class="sekcija-naslov">Šta ide u svaki burger</h2>
+
+        <div class="sastojci-kolone">
+          <ul class="sastojci-lista" role="list">
+            <li>Domaća zemička <span class="napomena rukom">(pečemo sami)</span></li>
+            <li>Juneće meso <span class="napomena rukom">(meljemo sami)</span></li>
+            <li>Čedar sir</li>
+            <li>Hrskava slaninica</li>
+            <li>Burger sos <span class="napomena rukom">(naš recept)</span></li>
+          </ul>
+          <ul class="sastojci-lista" role="list">
+            <li>Luk <span class="napomena rukom">(iz naše bašte)</span></li>
+            <li>Paradajz <span class="napomena rukom">(iz naše bašte)</span></li>
+            <li>Kiseli krastavci <span class="napomena rukom">(domaći)</span></li>
+            <li>Iceberg salata</li>
+            <li class="sastojci-uz-sve">Uz sve: pomfrit 200 g + sok po želji</li>
+          </ul>
+        </div>
+
+        <div class="po-zelji">
+          <h3 class="po-zelji-naslov rukom">Po želji, samo reci:</h3>
+          <p>
+            Pesto sos · senf · mini kečap ili majonez uz pomfrit · bilo koji
+            prilog napolje ako ga ne jedeš.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== KAFA ===================== -->
+      <section class="sekcija sekcija-kafa" aria-labelledby="kafa-naslov">
+        <h2 id="kafa-naslov" class="sekcija-naslov">
+          Kafa
+          <span class="kafa-label rukom">dok čekaš da se ispeče</span>
+        </h2>
+
+        <div class="kafa-mreza">
+          <article class="kafa-stavka">
+            <h3 class="kafa-ime">Domaća turska</h3>
+            <p class="kafa-opis rukom">kuvana u džezvi, kako se kuva kod kuće</p>
+            <p class="kafa-cena">
+              <span class="cena cena-mala">
+                <svg class="cena-krug" viewBox="0 0 130 64" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M14 34 C11 15 40 6 66 7 C95 8 119 17 117 33 C115 50 87 58 58 57 C33 56 14 50 15 36 C15 28 23 21 33 18" />
+                </svg>
+                130 din
+              </span>
+            </p>
+          </article>
+          <article class="kafa-stavka">
+            <h3 class="kafa-ime">Espreso</h3>
+            <p class="kafa-opis rukom">kratka i jaka, za poneti</p>
+            <p class="kafa-cena">
+              <span class="cena cena-mala">
+                <svg class="cena-krug" viewBox="0 0 130 64" preserveAspectRatio="none" aria-hidden="true">
+                  <path d="M14 34 C11 15 40 6 66 7 C95 8 119 17 117 33 C115 50 87 58 58 57 C33 56 14 50 15 36 C15 28 23 21 33 18" />
+                </svg>
+                150 din
+              </span>
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <!-- ===================== KONTAKT ===================== -->
+      <section class="sekcija sekcija-kontakt" aria-labelledby="kontakt-naslov">
+        <h2 id="kontakt-naslov" class="sekcija-naslov">Nađi prikolicu</h2>
+        <!-- Sadržaj kutija se popunjava iz src/site.config.js -->
+        <div id="kontakt-mreza" class="kontakt-mreza"></div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="footer">
+      <p>
+        <strong class="footer-ime">Burgeri Bato!</strong>
+        <span class="footer-slogan rukom">sve što može domaće, biće domaće.</span>
+      </p>
+    </footer>
+  </body>
+</html>
