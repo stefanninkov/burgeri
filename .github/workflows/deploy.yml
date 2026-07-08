@@ -2,7 +2,10 @@ name: Deploy na GitHub Pages
 
 on:
   push:
-    branches: [main]
+    # GitHub Pages environment dozvoljava deploy samo sa default grane.
+    # Kad u Settings > General promeniš default granu na "main", možeš
+    # da obrišeš claude granu iz ove liste.
+    branches: [main, claude/burgeri-bato-landing-1xc11a]
   workflow_dispatch:
 
 permissions:
